@@ -31,21 +31,11 @@
 - **۱۴ تم اختصاصی با کنتراست خودکار**: شامل *Amareh Editorial*، *Violet Dusk*، *Cyber Neon*، *Emerald Matrix*، *Gold Luxe*، *Ghost Glass* و ۸ تم دیگر با تشخیص خودکار پس‌زمینه روشن/تیره.
 - **هاله‌ی نوری قابل تنظیم (Halo Glow)**: هاله‌ی نرم دنباله‌کننده قابل تنظیم از `10%` تا `140%` و قابلیت خاموش/روشن.
 - **کلید میانبر سریع (`Ctrl + Alt + M`)**: توقف یا فعال‌سازی فوری نشانگر و بازگردانی سالم نشانگر اصلی ویندوز در هر لحظه.
-- **رابط کاربری تماماً انگلیسی (English UI)** با تایپوگرافی مدرن (`Segoe UI Variable` / `Cascadia Mono`) و پنل تست زنده.
 
 ## دانلود و نصب
 
 از بخش **[Releases](https://github.com/Amareh-Labs/Pixelex/releases/latest)** یکی از دو نسخه زیر را دانلود کنید:
 
 - **`Pixelex_Portable_Windows.exe`** — نسخه **بدون نیاز به نصب** (اجرای مستقیم از هر پوشه)
-- **`Pixelex_Setup_Windows.exe`** — نسخه **با ویزارد نصب** (ساخت شورتکات دسکتاپ و Start Menu، اجرای خودکار با ویندوز و حذف کامل از Windows Settings)
-
+- **`Pixelex_Setup_Windows.exe`** — نسخه **اصلی و فایل نصبی و اجرا در هر موقعی که بخواهید**
 > **نکته اضطراری:** در هر زمان می‌توانید با کلید ترکیبی `Ctrl + Alt + M`، گزینه‌ی `Restore Windows Cursor` در منوی کنار ساعت، یا اجرای `Pixelex_Portable_Windows.exe --restore` نشانگر پیش‌فرض ویندوز را برگردانید.
-
-## بیلد از سورس (Build from Source)
-
-نیاز به نصب هیچ SDK اضافه‌ای نیست؛ بیلد مستقیماً با کامپایلر داخلی `.NET Framework 4.x` ویندوز انجام می‌شود:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\build.ps1
-```
