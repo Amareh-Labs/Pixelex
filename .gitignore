@@ -1,5 +1,6 @@
 dist/*.exe
 *.exe
+*.mp4
 *.pdb
 *.user
 *.suo
